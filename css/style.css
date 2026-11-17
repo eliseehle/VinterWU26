@@ -1,1 +1,72 @@
 /* Här skrivs all din CSS */
+/* Här skrivs all din CSS */
+#wrapper {
+    display: grid;
+    height:150vh;
+    width: 100%;
+    grid-template-columns: 40% 30% 30%; 
+    grid-template-rows: 15% 5% 70% 10%;
+    grid-template-areas: 
+    'hd hd hd '
+    'nv nv nv '
+    'as cnt cnt'
+    'ft ft ft';
+}
+hd{
+    grid-area: hd; 
+    background-color: #3FA150;
+    f
+}
+nv{
+    grid-area: nv; 
+    background-color: aqua;
+}
+as{
+    grid-area: as;
+    background-color:#3EA070;
+    font-family: fantasy;
+    font-size:large
+    
+
+}
+cnt{
+    grid-area: cnt;
+    background-color: #3EA070;
+}
+ft{
+    grid-area: ft;
+    background-color: #3EA070;
+}
+.Bild1{ 
+   width: 200px;
+   height: auto;
+}
+.Bild2{
+    
+    width: 200px;
+    height: auto;
+
+}
+.Bild3{
+   
+    width: 150px;
+    height: auto;
+
+}
+.Bild4{
+   
+    width:300px;
+    height: auto;
+}
+p{
+    font-family: fantasy;
+    font-size:large
+}
+q{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+v{
+    font-family: 'fantasy';
+    font-size:100px
+}
